@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos base */
+body {
+  @apply bg-gray-100 text-gray-900 min-h-screen;
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-200 rounded;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-400 rounded hover:bg-gray-500;
+}
+
+/* Animación para el drag */
+.dragging {
+  @apply opacity-50 scale-105;
+}
+
+/* Focus visible para accesibilidad */
+.focus-visible:focus {
+  @apply outline-none ring-2 ring-caju-blue ring-offset-2;
+}
